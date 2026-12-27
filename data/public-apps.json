@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-25T18:32:49.155752+00:00",
+  "generatedAt": "2026-12-27T16:53:02.183023+00:00",
   "apps": [
     {
       "slug": "funkle",
@@ -75,7 +75,7 @@
     {
       "slug": "muvamii",
       "name": "Muvamii",
-      "summary": "Bewegungen nachzeichnen, Posen aus dem Gedächtnis nachmachen und mit 20 Aufgaben einen gemeinsamen Spieleabend gestalten.",
+      "summary": "Bewegungen und Posen nachmachen, 20 Aufgaben kombinieren und private Online-Runden per Einladungscode spielen.",
       "bundleId": "local.integration.motionpose.combinedhost",
       "appleId": 6824460361,
       "icon": "app-icons/muvamii.jpg",

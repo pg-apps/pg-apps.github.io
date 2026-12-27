@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T08:04:42.370884+00:00",
+  "generatedAt": "2026-12-27T16:53:02.183023+00:00",
   "source": "Google Play Console production and public Google Play listings",
   "apps": {
     "rynolo": {
@@ -12,7 +12,7 @@
       "status": "published",
       "track": "production",
       "developerName": "Philipp Graef",
-      "checkedAt": "2026-12-21T08:04:42.370884+00:00",
+      "checkedAt": "2026-12-27T16:53:02.183023+00:00",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.philippgraef.rynolo"
     },
     "recht-medizinisch": {
@@ -24,7 +24,7 @@
       "status": "published",
       "track": "production",
       "developerName": "Philipp Graef",
-      "checkedAt": "2026-12-21T08:04:42.370884+00:00",
+      "checkedAt": "2026-12-27T16:53:02.183023+00:00",
       "storeUrl": "https://play.google.com/store/apps/details?id=de.philippgraef.rechtmedizinisch.android"
     },
     "pond-sparks": {
@@ -36,7 +36,7 @@
       "versionCode": 13,
       "minimumAndroidVersion": "8.0",
       "releaseDate": "2026-11-23",
-      "checkedAt": "2026-12-21T08:04:42.370884+00:00",
+      "checkedAt": "2026-12-27T16:53:02.183023+00:00",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.teichfunken.pond"
     },
     "muvamii": {
@@ -48,7 +48,7 @@
       "versionCode": 16,
       "minimumAndroidVersion": "8.0",
       "releaseDate": "2026-12-13",
-      "checkedAt": "2026-12-21T08:04:42.370884+00:00",
+      "checkedAt": "2026-12-27T16:53:02.183023+00:00",
       "storeUrl": "https://play.google.com/store/apps/details?id=io.github.pgapps.muvamii"
     }
   }
